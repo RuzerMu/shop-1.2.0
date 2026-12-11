@@ -1,0 +1,13 @@
+settings:
+  # Prevent putting Shulker Boxes or Bundles inside /bp (reduces NBT/chunk dupe risks)
+  allow-containers-in-backpack: false
+  # Cooldown in milliseconds between shop purchases to prevent packet-spam dupes
+  purchase-cooldown-ms: 250
+
+items:
+  mace:
+    material: MACE
+    price: 441
+  totem:
+    material: TOTEM_OF_UNDYING
+    price: 100
